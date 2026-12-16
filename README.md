@@ -1,54 +1,81 @@
-# ![Johan Jagalur](assets/profile-banner.svg)
+# ![Johan Jagalur: full-stack developer and ASU Computer Science (Cybersecurity) student seeking Summer 2027 software engineering internships](assets/profile-banner.svg)
 
-**Computer Science (Cybersecurity) at Arizona State University · Class of 2028 · Tempe, AZ**
+**I build full-stack web apps and like figuring out where they break.** Computer Science (Cybersecurity) student at Arizona State University, based in Tempe, AZ.
 
-I build full-stack web apps and like figuring out where they break. At ASU, I’m the VP of Technology for Startup Village and work as an ETS Unified IT Support Aide for the School for Engineering of Matter, Transport and Energy.
+- **Looking for:** Summer 2027 software engineering internships (available after May 10, 2027 through Aug 15, 2027)
+- **Studying:** B.S. Computer Science (Cybersecurity), ASU, expected May 2028
+- **Working:** ETS Unified IT Support Aide at ASU, and VP of Technology for Startup Village
+- **Reach me:** [Portfolio](https://johanj.dev) · [LinkedIn](https://www.linkedin.com/in/johan-jagalur-8907822b9/) · [me@johanj.dev](mailto:me@johanj.dev)
 
-[Portfolio](https://johanj.dev) · [LinkedIn](https://www.linkedin.com/in/johan-jagalur-8907822b9/) · [Email](mailto:me@johanj.dev)
+## Featured work
 
-Open to **Summer 2027 software engineering internships**.
+### 1. [NoughtLabs (Nascent)](https://www.noughtlabs.si/)
 
-## Building
+A client review tool for interior designers: designers share renders, clients mark up the changes they want, and feedback and approvals stay tracked in one place. AI concept previews are optional. I'm the Full-Stack Developer and wrote nearly all of the code.
 
-### [NoughtLabs](https://www.noughtlabs.si/) · Nascent
-
-I work on Nascent, a client review tool for interior designers. Designers share renders, clients mark up requested changes, and both can keep track of feedback and approvals. Optional AI previews help clients see what a change might look like before the designer revises the render.
+**Status:** Used by a few interior designers and in demos. No paying customers.
 
 `React` `TypeScript` `Vite` `Express` `Supabase`
 
-### [Ksana](https://ksana.co.in)
+### 2. [Ksana](https://ksana.co.in)
 
-I built a cashless event operations platform for concerts, covering wristband credits, payments, and separate tools for attendees, staff, and admins. I implemented signed sessions and role-based access, and added automated API and OpenAPI contract tests. It’s currently in development and being tested at small venues. The client code is private.
+A cashless event-operations platform for concerts: wristband credits, transaction handling, and separate tools for attendees, staff and admins. It has signed sessions, role-based access and OpenAPI contract tests. To prevent overselling tickets, orders use serializable transactions, row locks and idempotent requests.
+
+**Status:** In development and being tested at small venues. Client code is private.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `OpenAPI`
 
-### [Continuity Ghost](https://devpost.com/software/continuity-ghost)
+### 3. [Continuity Ghost](https://devpost.com/software/continuity-ghost)
 
-**SunHacks 9.0 winner · Best Use of Gemini API.** My team built a video continuity checker that samples frames with FFmpeg, uses Gemini to flag possible mistakes between shots, and shows timestamped evidence for a person to review.
+A video continuity checker for filmmakers. It samples frames with FFmpeg, uses Gemini to flag possible mistakes between shots, and shows timestamped evidence for a person to review.
 
-`Next.js` `FFmpeg` `Gemini` `Supermemory` `PostgreSQL`
+**Status:** SunHacks 9.0 hackathon prototype. Won `[MLH] Best Use of Gemini API` (category award). I was the primary developer on a four-person team.
 
-### [Startup Village](https://startupvillage.xyz)
+`Next.js` `TypeScript` `FFmpeg` `Gemini` `Supermemory` `PostgreSQL`
 
-I built the ASU club’s site and an authenticated content editor so officers can publish event updates without editing code. I also support the club’s event tech and participant communications. [Source code](https://github.com/JohanFJ101/Svwebsite)
+### 4. [Startup Village](https://startupvillage.xyz)
 
-`React` `TypeScript` `Vite` `Vercel`
+The ASU club's website, plus an authenticated content editor so officers can publish event updates without editing code. I built it and I'm the club's VP of Technology. [Source code](https://github.com/JohanFJ101/Svwebsite)
+
+**Status:** In production at startupvillage.xyz.
+
+`React` `TypeScript` `Vite` `Tailwind CSS` `Vercel`
+
+## Skills
+
+- **Languages:** TypeScript, JavaScript, Python, Java, C++, SQL, HTML/CSS
+- **Frameworks & libraries:** React, Next.js, Express, Vite, Prisma, JavaFX, Tailwind CSS
+- **Databases & cloud:** PostgreSQL, Vercel, AWS Amplify
+- **Tools:** Git/GitHub, Node.js, OpenAPI, Vitest, FFmpeg, Gemini API
+- **Security & systems:** Linux (Debian), SSH, Tailscale, systemd, Docker, ServiceNow, Active Directory, JAMF
 
 ## Security and systems
 
-I earned **259/259 challenge points across Modules 1–3 of pwn.college** in ASU’s CSE 365 and completed TryHackMe’s Pre-Security path. I keep challenge solutions off GitHub. I also run a headless Debian home lab and use SSH, systemd, and Tailscale to manage services and troubleshoot them.
+- **pwn.college:** 259/259 points across Modules 1–3 in ASU's CSE 365 (Information Assurance), covering Linux access control, HTTP, SQL and web security. I keep challenge solutions off GitHub.
+- **TryHackMe:** Pre-Security and Cyber Security 101 paths.
+- **Home lab:** a headless Debian 13 server (ThinkPad T480) running Docker services, with SSH, Tailscale and systemd. It's where I practice setting up services and troubleshooting them.
 
-## More work
+## Experience and leadership
 
-- **ASU EPICS:** Worked with a five-person team and a nonprofit client to define a shelter bed-availability feature for an existing resource map.
-- **ASU Software Engineering:** Coordinated requirements, sprint planning, and deliverable reviews for a five-person Java/JavaFX project.
-- **Design and media:** Created event and social graphics for Magnifeier and worked on filming and editing in a small video production team.
+- **ETS Unified IT Support Aide, ASU (Oct 2026 – present):** IT support for the School for Engineering of Matter, Transport and Energy (SEMTE), using ServiceNow, Active Directory, JAMF and RDM.
+- **VP of Technology, Startup Village (ASU):** Handles the club's website and technical systems and supports event technology and participant communications.
+- **ASU EPICS, Florida Community Innovations:** Team member on a five-person team. We helped scope a shelter bed-availability feature for an existing community resource app. Not deployed.
+- **CSE 360 Software Engineering:** Project Coordinator for a five-person Java/JavaFX team.
+- **Design and media:** Event graphics for Magnifeier, and video production in a three-person team (shared credit).
+
+## Education
+
+**Arizona State University:** B.S. Computer Science (Cybersecurity), expected May 2028. GPA 3.84, Major GPA 4.03, Dean's List (3 semesters).
 
 <details>
-<summary>Side projects and practice</summary>
+<summary><strong>Side projects and practice</strong></summary>
 
 - [**TrueTrace**](https://devpost.com/software/truetrace): Hackathon prototype that combines Gemini and the Google Fact Check API to help check claims.
 - [**CodexMCP**](https://github.com/JohanFJ101/CodexMCP): MCP server that hands routine queries off to a lower-cost model.
 - [**NeetCode submissions**](https://github.com/JohanFJ101/neetcode-submissions): Python solutions for data structures and algorithms practice.
 
 </details>
+
+## Contact
+
+[Portfolio](https://johanj.dev) · [LinkedIn](https://www.linkedin.com/in/johan-jagalur-8907822b9/) · [me@johanj.dev](mailto:me@johanj.dev)
